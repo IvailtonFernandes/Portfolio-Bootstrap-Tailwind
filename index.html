@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio - Ivailton</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="#">Meu Portfólio</a>
+    </div>
+  </nav>
+
+  <!-- Header -->
+  <header class="py-10 bg-white shadow-md">
+    <div class="container text-center">
+      <img src="./img/imgIvailton.jpeg" alt="Foto" class=" w-60 h-60 rounded-full mx-auto mb-4 border-4 border-blue-500">
+      <h1 class="text-4xl font-bold">Ivailton Fernandes</h1>
+      <p class="text-lg text-gray-600 mt-2">Desenvolvedor em formação • Apaixonado por tecnologia e aprendizado constante</p>
+    </div>
+  </header>
+
+  <!-- Sobre mim -->
+  <section class="container my-10">
+    <h2 class="text-3xl font-bold mb-4 text-center">Sobre Mim</h2>
+    <p class="text-center max-w-2xl mx-auto">
+      Olá! Meu nome é Ivailton e estou estudando desenvolvimento de sistema no IFMG. Gosto de musculação, estudar e estou em busca de uma vaga na área de desenvolvimento.
+    </p>
+  </section>
+
+  <!-- Habilidades -->
+  <section class="container my-10">
+    <h2 class="text-3xl font-bold mb-6 text-center">Minhas Habilidades</h2>
+
+    <div class="row g-4 justify-content-center">
+
+      <div class="col-md-3">
+        <div class="p-4 bg-white shadow rounded-xl text-center">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" class="w-16 h-16 mx-auto mb-3" />
+          <h3 class="text-xl font-semibold mb-2">HTML</h3>
+          <p>Estruturação de páginas web.</p>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="p-4 bg-white shadow rounded-xl text-center">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" class="w-16 h-16 mx-auto mb-3" />
+          <h3 class="text-xl font-semibold mb-2">CSS</h3>
+          <p>Estilização de interfaces.</p>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="p-4 bg-white shadow rounded-xl text-center">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" class="w-16 h-16 mx-auto mb-3" />
+          <h3 class="text-xl font-semibold mb-2">SASS</h3>
+          <p>Pré-processador CSS.</p>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="p-4 bg-white shadow rounded-xl text-center">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" class="w-16 h-16 mx-auto mb-3" />
+          <h3 class="text-xl font-semibold mb-2">Bootstrap</h3>
+          <p>Framework para layouts responsivos.</p>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="p-4 bg-white shadow rounded-xl text-center">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" class="w-16 h-16 mx-auto mb-3" />
+          <h3 class="text-xl font-semibold mb-2">JavaScript</h3>
+          <p>Interatividade e lógica.</p>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="p-4 bg-white shadow rounded-xl text-center">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" class="w-16 h-16 mx-auto mb-3" />
+          <h3 class="text-xl font-semibold mb-2">C#</h3>
+          <p>Programação orientada a objetos.</p>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="p-4 bg-white shadow rounded-xl text-center">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" class="w-16 h-16 mx-auto mb-3" />
+          <h3 class="text-xl font-semibold mb-2">MySQL</h3>
+          <p>Banco de dados relacional.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Formulário de Contato -->
+  <section class="container my-10">
+    <h2 class="text-3xl font-bold text-center mb-6">Contato</h2>
+
+    <form class="max-w-xl mx-auto bg-white shadow p-6 rounded-xl">
+
+      <div class="mb-3">
+        <label class="form-label">Nome</label>
+        <input type="text" class="form-control" placeholder="Seu nome">
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">E-mail</label>
+        <input type="email" class="form-control" placeholder="seuemail@gmail.com">
+      </div>
+
+      <div class="mb-3">
+        <label class="form-label">Mensagem</label>
+        <textarea class="form-control" rows="4" placeholder="Digite sua mensagem..."></textarea>
+      </div>
+
+      <button type="submit" class="btn btn-primary w-100 py-2">Enviar</button>
+    </form>
+  </section>
+
+  <!-- Rodapé -->
+  <footer class="text-center py-4 bg-dark text-white mt-10">
+    © 2025 - Portfólio Ivailton
+  </footer>
+
+</body>
+</html>
